@@ -1,0 +1,23 @@
+** Drc report for usbc-3v3-psu.kicad_pcb **
+** Created on 2026-11-28T23:28:12 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 1 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error (excluded)
+    @(65.0000 mm, 56.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(67.7500 mm, 73.2500 mm): PTH pad SH [GND] of J1
+    J1 SH THT pad; B.Cu GND'ye tam bağlı. F.Cu'da CC/VBUS yolları spoke'ları kısıtlıyor. Mekanik ayak, elektriksel sorun yok.
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
